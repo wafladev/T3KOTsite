@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Тест сайт</title>
-<meta name="description" content="ТЭКОТ — игра с открытым миром.">
+<title>T3KOT — 3D-платформер от первого лица</title>
+<meta name="description" content="T3KOT — 3D-платформер от первого лица на Godot 4.7: башня, гроза, движущиеся облака и поддержка геймпада. Сборки для Windows, Linux и Android.">
 <meta name="theme-color" content="#050806">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Cpath d='M4 4h36v36H4z' fill='%23050806'/%3E%3Cpath d='M12 12h8v4h-4v12h12v-4h4v8H12zM24 12h8v8h-4v-4h-4z' fill='%234f9a78'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -132,10 +132,10 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
       <svg viewBox="0 0 44 44" width="44" height="44" fill="none" stroke="currentColor" stroke-width="4" shape-rendering="crispEdges" aria-hidden="true"><path d="M4 4h36v36H4z" opacity=".45"/><path d="M12 12h8v4h-4v12h12v-4h4v8H12zM24 12h8v8h-4v-4h-4z" fill="currentColor" stroke="none"/></svg>
     </a>
     <div class="links"><a href="#about">Обзор</a><a href="#gallery">Фото</a><a href="#cards">Управление</a><a href="#list">Скачать</a></div>
-    <a class="btn" href="https://github.com/134rt5yt-svg/T3KOT">Install</a>
+    <a class="btn" href="https://github.com/wafladev/T3KOT/releases/latest">Скачать</a>
     <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   </div>
-  <div class="menu" id="menu"><a href="#about">Обзор</a><a href="#gallery">Фото</a><a href="#cards">Управление</a><a href="#list">Скачать</a><a class="btn" href="https://github.com/">Install</a></div>
+  <div class="menu" id="menu"><a href="#about">Обзор</a><a href="#gallery">Фото</a><a href="#cards">Управление</a><a href="#list">Скачать</a><a class="btn" href="https://github.com/wafladev/T3KOT/releases/latest">Скачать</a></div>
 </nav>
 
 <header class="hero" id="home">
@@ -150,15 +150,18 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 <section class="block" id="about"><div class="wrap about">
   <div class="txt rv" data-rv>
     <h2>Обзор</h2>
-    <p>3D-платформер от первого лица, построенный на Godot 4.7. Вы поднимаетесь сквозь густой туман: прыгаете по платформам, отталкиваетесь от стен.</p>
+    <p>3D-платформер от первого лица, построенный на Godot 4.7. Поднимайтесь по гигантским каменным платформам сквозь дождь, молнии и ветер к вершине башни — и доберитесь до финала.</p>
     <ul class="feat">
       <li>Вид от первого лица с живой камерой: покачивание при беге, приседание при приземлении, крен при стрейфе</li>
       <li>Прыжки от стен с замедлением времени рядом с поверхностью</li>
+      <li>Живая гроза: дождь и капли на линзе, молнии с громом, порывы ветра и лужи на платформах</li>
+      <li>Процедурное небо с движущимися облаками и графика в духе PlayStation 1</li>
       <li>Автоматические чекпоинты - падение в туман возвращает к последней безопасной платформе</li>
-      <li>Сборки для Windows и Linux</li>
+      <li>Управление с клавиатуры, мыши, сенсорного экрана и геймпада</li>
+      <li>Сборки для Windows, Linux и Android</li>
     </ul>
   </div>
-  <blockquote class="rv" data-rv style="--d:.15s">Игра разрабатывается ещё</blockquote>
+  <blockquote class="rv" data-rv style="--d:.15s">Релиз v1.4 — Gamepad and Clouds Update</blockquote>
 </div></section>
 
 <section class="block" id="gallery"><div class="wrap">
@@ -172,16 +175,18 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 <section class="block" id="cards"><div class="wrap">
   <div class="head rv" data-rv><h2>Управление</h2></div>
   <div class="cards">
-    <div class="px rv" data-rv><div class="in"><h3>Передвижение</h3><p>WASD или стрелки: движение, мышь: обзор. Esc освобождает и захватывает курсор.</p></div></div>
-    <div class="px rv" data-rv style="--d:.1s"><div class="in"><h3>Прыжки</h3><p>Пробел: прыжок. Прижмитесь к стене в воздухе и нажмите пробел, чтобы оттолкнуться от неё.</p></div></div>
+    <div class="px rv" data-rv><div class="in"><h3>Передвижение</h3><p>WASD или стрелки: движение, мышь: обзор, Esc: пауза. На телефоне: левый джойстик: движение, свайп по правой половине экрана: обзор.</p></div></div>
+    <div class="px rv" data-rv style="--d:.1s"><div class="in"><h3>Прыжки</h3><p>Пробел: прыжок. Прижмитесь к стене в воздухе и нажмите пробел, чтобы оттолкнуться от неё. На геймпаде: левый стик: движение, правый стик: обзор, A: прыжок, Start: пауза.</p></div></div>
   </div>
 </div></section>
 
 <section class="block" id="list"><div class="wrap">
   <div class="head rv" data-rv><h2>Скачать</h2></div>
   <ul class="list rv" data-rv>
-    <li><a href="fog-platformer/build/T3KOT_v1.0_Windows.exe"><span>Windows</span><small>T3KOT v1.0 - .exe, x64</small></a></li>
-    <li><a href="fog-platformer/build/T3KOT_v1.0_Linux.x86_64"><span>Linux</span><small>T3KOT v1.0 - исполняемый файл, x86_64</small></a></li>
+    <li><a href="https://github.com/wafladev/T3KOT/releases/latest/download/T3KOT.exe"><span>Windows</span><small>T3KOT v1.4 - .exe, x64</small></a></li>
+    <li><a href="https://github.com/wafladev/T3KOT/releases/latest/download/T3KOT.x86_64"><span>Linux</span><small>T3KOT v1.4 - исполняемый файл, x86_64</small></a></li>
+    <li><a href="https://github.com/wafladev/T3KOT/releases/latest/download/T3KOT.apk"><span>Android</span><small>T3KOT v1.4 - .apk, arm64</small></a></li>
+    <li><a href="https://github.com/wafladev/T3KOT"><span>Исходный код</span><small>GitHub: wafladev/T3KOT</small></a></li>
     <li><a href="#about"><span>Движок</span><small>Godot 4.7, Forward+</small></a></li>
     <li><a href="#gallery"><span>Скриншоты</span><small>Посмотреть игру в картинках</small></a></li>
   </ul>
